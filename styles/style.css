@@ -1,5 +1,3 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
-
 .page {
   color-scheme: var(--color-scheme);
   color: var(--text-color);
@@ -274,6 +272,14 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .header__title {
+    text-shadow: 4px 4px 0 #ff0070;
+  }
+
+  .footer__title {
+    text-shadow: 2px 2px 0 #ff0070;
   }
 
   .section_reason,

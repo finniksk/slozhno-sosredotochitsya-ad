@@ -1,0 +1,1 @@
+https://github.com/finniksk/slozhno-sosredotochitsya-ad.git
